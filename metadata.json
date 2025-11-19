@@ -1,0 +1,7 @@
+{
+  "name": "InterviewForge AI",
+  "description": "An advanced AI mock interview platform that analyzes resumes against job descriptions, conducts voice-enabled technical interviews, and provides data-driven feedback reports.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
